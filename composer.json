@@ -1,0 +1,13 @@
+{
+    "name": "phumiphut/bloodbook",
+    "description": "Description of project Bloodbook.",
+    "authors": [
+        {
+            "name": "Phumiphut Phumisantiphong",
+            "email": "phumiphut.p@gmail.com"
+        }
+    ],
+    "require": {
+        "catfan/medoo": "dev-master"
+    }
+}
